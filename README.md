@@ -1,52 +1,31 @@
-# Hello 👋
-I'm Neta, a Full-stack Developer and Ex. product and marketing. In just 4 months, I taught myself how to code and built my first software. Since then I have since built impactful web applications for clients. I am passionate about tech, learning, and leveraging my unique combination of skills to create market-ready, user-friendly digital products.
+# 👋
+I'm Neta — I'm what you get when you mix 15+ years in product, marketing, and engineering with a passion for building. I run my own business, Hadigitalit, where I bootstrap my own software (3 live, more coming), lecture on AI-first building, and run two communities for women in tech.
+
+I build in public, ship imperfectly, and learn out loud. If you're into that too — we'll probably get along ^_^
 
 <img width="200" alt="cat" src="https://github.com/netadror/netadror/assets/118823025/59c8a547-a5b5-4f6a-b35f-7231d312e091">
 
-## 🚀 Some of My Projects
-### Project 1: Training Software for a Business Intelligence Company - already in use by client
-   - Guided client through product requirements
-   - Project management
-   - Planned UI & designed app screens
-   - React.js and Firebase
-   - [link](https://www.tinokys.com/)
+## Some of My Projects
+Live products I built, designed, and launched from scratch.
 
-<img width="400" alt="tinokys" src="https://github.com/user-attachments/assets/c423d1dd-06f0-4ba4-92c0-1845df03d2ae">
+TINO — Business Intelligence software (Live)
+MDT Portaal — LMS platform for EdTech companies, a B2B SaaS (Live)
+Optimizebear — AI-powered landing page optimizer: instant feedback on copy, SEO, and design (Beta)
+Neta's Loft — my life as a 3D game. You play as a cat, find tokens, and knock things over. A full dating game is on the way (Live)
 
-### Project 2: EdTech Application for Dutch Government Contractors - now a B2B SaaS business 
-   - Spearheaded product requirement discussions with client
-   - Crafted detailed work plan & UI designs
-   - Developed a multi-tenant platform with React.js and Firebase
-   - [link](https://www.mdtportaal.nl/)
+More products in development. 
 
-<img width="400" alt="mdtportal" src="https://github.com/user-attachments/assets/4cdec3ca-efc8-4869-af09-4fa2623855f5" />
+99% of my code is private, the public repos were all build as part of my learning journey and yes they're cringe but cringe is important! :D
 
-### Project 3 (In Beta): AI-powered B2C SaaS in product marketing
-   - Integrating a few AI models
-   - Full-stack development & UI/UX design
-   - [link](https://optimizebear.com/)
+## What I do
+- Build software — I develop, maintain, and market my own bootstrapped products
+- Lecture — AI-first indie hacking, moving from product to dev, building communities, AI-first architecture, and designing UI for AI products
+- Consult — 1:1 or project-based: UI/UX audits, AI-first systems & multi-agent architecture, product strategy, and personal branding
+- Run 2 builder communities
+- Do live webinars for free on my X and YouTube
 
-<img width="400" alt="optimize bear" src="https://github.com/user-attachments/assets/9aa3427f-e6ae-43c5-a9cb-363d542ed92c" />
+Recent talks: AI Slop: Why Your AI Products Look Bad · Security for Builders: Practical Code Tips · Build a Website in 15 Min with Claude Code
 
-
-### Rest of the projects here (and public repos) were all build as part of my learning journey and are not real-world products like the other
-
-## 🔧 Tech Stack
-   - HTML, CSS
-   - Tailwind
-   - React.js
-   - Node.js
-   - Firebase
-   - Express.js
-
-## 🌟 Beyond Coding
-With 10+ years in tech, as a Marketing Manager and Product Manager, I bring:
-   - Deep understanding of end-users and UI/UX principles
-   - Strong grasp of business strategy and product positioning
-   - Extensive experience in Product Marketing, CRM, Automation, Growth, Community Building, and much more
-
-## 🤝 Let's Connect!
-   - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/netadror/), [website](https://hadigitalit.com)
-   - 🌱 I'm continuously learning and growing my skillset
-   - ⚡ Fun fact: [I'm also a photographer!](https://www.netadror.com)
-   - 💬 Happy to chat about web development, tech, and the history of computers ^_^
+## Where to find me
+   - [LinkedIn](https://www.linkedin.com/in/netadror/), [website](https://hadigitalit.com), [x](https://x.com/netadror), [YouTube](https://www.youtube.com/@NetaDror),
+   - Fun fact: [I'm also a photographer!](https://www.netadror.com)
