@@ -8,10 +8,10 @@ I build in public, ship imperfectly, and learn out loud. If you're into that too
 ## Some of My Projects
 Live products I built, designed, and launched from scratch.
 
-TINO — Business Intelligence software (Live)
-MDT Portaal — LMS platform for EdTech companies, a B2B SaaS (Live)
-Optimizebear — AI-powered landing page optimizer: instant feedback on copy, SEO, and design (Beta)
-Neta's Loft — my life as a 3D game. You play as a cat, find tokens, and knock things over. A full dating game is on the way (Live)
+- TINO — Business Intelligence software (Live)
+- MDT Portaal — LMS platform for EdTech companies, a B2B SaaS (Live)
+- Optimizebear — AI-powered landing page optimizer: instant feedback on copy, SEO, and design (Beta)
+- Neta's Loft — my life as a 3D game. You play as a cat, find tokens, and knock things over. A full dating game is on the way (in development)
 
 More products in development. 
 
