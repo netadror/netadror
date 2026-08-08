@@ -1,7 +1,7 @@
-# 👋
-I'm Neta — I'm what you get when you mix 15+ years in product, marketing, and engineering with a passion for building. I run my own business, Hadigitalit, where I bootstrap my own software (3 live, more coming), lecture on AI-first building, and run two communities for women in tech.
+# hello
+I'm what you get when you mix 15+ years in product, marketing, and engineering with a passion for building. I run my own business, Hadigitalit, where I bootstrap my own software (3 live, more coming), lecture on AI-first building, and run two communities for women in tech.
 
-I build in public, ship imperfectly, and learn out loud. If you're into that too — we'll probably get along ^_^
+I build in public, ship imperfectly, and learn out loud. If you're into that too, we'll probably get along ^_^
 
 <img width="200" alt="cat" src="https://github.com/netadror/netadror/assets/118823025/59c8a547-a5b5-4f6a-b35f-7231d312e091">
 
