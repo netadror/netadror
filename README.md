@@ -5,13 +5,13 @@ I build in public, ship imperfectly, and learn out loud. If you're into that too
 
 <img width="200" alt="cat" src="https://github.com/netadror/netadror/assets/118823025/59c8a547-a5b5-4f6a-b35f-7231d312e091">
 
-## Some of My Projects
+## Some of my apps
 Live products I built, designed, and launched from scratch.
 
-- TINO — Business Intelligence software (Live)
-- MDT Portaal — LMS platform for EdTech companies, a B2B SaaS (Live)
-- Optimizebear — AI-powered landing page optimizer: instant feedback on copy, SEO, and design (Beta)
-- Neta's Loft — my life as a 3D game. You play as a cat, find tokens, and knock things over. A full dating game is on the way (in development)
+- [OptimizeBear](https://optimizebear.com/): Free AI visibility and SEO checker
+- [WhatAreYouBuilding.ai](https://whatareyoubuilding.ai/): a directory of what builders are shipping, for people and AI agents.
+- [MDT Portaal](https://www.mdtportaal.nl/landing): LMS platform for EdTech companies, a B2B SaaS (Live)
+- [Neta's Loft](https://netasloft.com/world): my life as a 3D game. You play as a cat, find tokens, and knock things over. A full dating game is on the way.
 
 More products in development. 
 
